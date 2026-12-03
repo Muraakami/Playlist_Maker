@@ -4,8 +4,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/blueYP"
-    android:paddingHorizontal="@dimen/padding_horizontal">
+    android:paddingHorizontal="@dimen/padding_horizontal"
+    android:theme="@style/Base.Theme.PlaylistMaker">
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
@@ -16,7 +16,8 @@
             android:textColor="@color/whiteYP"
 
             android:layout_marginTop="14dp"
-            android:text="@string/app_name"/>
+            android:text="@string/app_name"
+            style="@style/mainMenuAppName"/>
     </FrameLayout>
     <LinearLayout
         android:layout_width="match_parent"
@@ -30,18 +31,10 @@
             android:layout_height="@dimen/button_height"
             android:layout_weight="1"
             android:layout_marginBottom="@dimen/main_menu_button_margin_bottom"
-            android:backgroundTint="@color/whiteYP"
 
-            android:textColor="@color/blackYP"
-            android:textSize="@dimen/text_size"
             android:text="@string/search"
-            android:textAllCaps="false"
-
-            app:cornerRadius="@dimen/main_menu_button_radius"
-            app:iconGravity="textStart"
-            app:iconTint="@color/blackYP"
-            app:iconPadding="@dimen/icon_and_text_padding"
-            app:icon="@drawable/ic_search"/>
+            app:icon="@drawable/ic_search"
+            style="@style/buttonsMainMenu"/>
 
         <Button
             android:id="@+id/main_library"
@@ -49,35 +42,18 @@
             android:layout_height="@dimen/button_height"
             android:layout_weight="1"
             android:layout_marginBottom="@dimen/main_menu_button_margin_bottom"
-            android:backgroundTint="@color/whiteYP"
 
-            android:textColor="@color/blackYP"
-            android:textSize="@dimen/text_size"
             android:text="@string/library"
-            android:textAllCaps="false"
-
-            app:cornerRadius="@dimen/main_menu_button_radius"
-            app:iconGravity="textStart"
-            app:iconTint="@color/blackYP"
-            app:iconPadding="@dimen/icon_and_text_padding"
-            app:icon="@drawable/ic_library"/>
+            app:icon="@drawable/ic_library"
+            style="@style/buttonsMainMenu"/>
         <Button
             android:id="@+id/main_settings"
             android:layout_width="match_parent"
             android:layout_height="@dimen/button_height"
             android:layout_weight="1"
-            android:backgroundTint="@color/whiteYP"
 
-            android:textColor="@color/blackYP"
-            android:textSize="@dimen/text_size"
             android:text="@string/settings"
-            android:textAllCaps="false"
-
-            app:cornerRadius="@dimen/main_menu_button_radius"
-            app:iconGravity="textStart"
-            app:iconTint="@color/blackYP"
-            app:iconPadding="@dimen/icon_and_text_padding"
-            app:icon="@drawable/ic_settings"/>
-
+            app:icon="@drawable/ic_settings"
+            style="@style/buttonsMainMenu"/>
     </LinearLayout>
 </LinearLayout>
