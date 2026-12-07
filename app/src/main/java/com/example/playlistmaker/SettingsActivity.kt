@@ -3,7 +3,9 @@ package com.example.playlistmaker
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.widget.FrameLayout
 import android.widget.ImageButton
+import android.widget.Switch
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.net.toUri
 
@@ -13,11 +15,16 @@ class SettingsActivity : AppCompatActivity() {
         setContentView(R.layout.activity_settings)
 
         val closeWindow = findViewById<ImageButton>(R.id.settingsCloseWindow)
-        val shareButton = findViewById<ImageButton>(R.id.settingsButtonShare)
-        val supportButton = findViewById<ImageButton>(R.id.settingsButtonSupport)
-        val agreeButton = findViewById<ImageButton>(R.id.settingsButtonUserAgreements)
+        val switchTheme = findViewById<FrameLayout>(R.id.settingsSwitchThemeFrame)
+        val shareButton = findViewById<FrameLayout>(R.id.settingsButtonShare)
+        val supportButton = findViewById<FrameLayout>(R.id.settingsButtonSupport)
+        val agreeButton = findViewById<FrameLayout>(R.id.settingsButtonUserAgreements)
 
         closeWindow.setOnClickListener { finish() }
+        switchTheme.setOnClickListener {
+            val switch = findViewById<Switch>(R.id.settingsSwitchTheme)
+            switch.isChecked = !switch.isChecked
+        }
         shareButton.setOnClickListener {
             val shareIntent = Intent(Intent.ACTION_SEND)
             shareIntent.putExtra(Intent.EXTRA_TEXT, getString(R.string.yandex_practicum))
