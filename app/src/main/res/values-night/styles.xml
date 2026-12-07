@@ -20,7 +20,7 @@
         <item name="android:letterSpacing">0</item>
     </style>
     
-    <style name="menuSettingsTextSettings">
+    <style name="menuSettingsTextHeader">
         <item name="android:textSize">@dimen/text_size</item>
         <item name="android:textColor">@color/whiteYP</item>
         <item name="fontFamily">@font/ys_display_medium</item>

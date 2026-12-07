@@ -11,20 +11,24 @@ import android.widget.ImageButton
 import androidx.appcompat.app.AppCompatActivity
 import com.example.playlistmaker.SearchActivity.Companion.TEXT_EDIT_CONST
 
-var textInEditText : String = TEXT_EDIT_CONST
-class SearchActivity : AppCompatActivity() {
 
+class SearchActivity : AppCompatActivity() {
+    private var textInEditText : String = TEXT_EDIT_CONST
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        if(savedInstanceState != null){
+            textInEditText =  savedInstanceState.getString(SEARCH_TEXT_EDIT, TEXT_EDIT_CONST)
+        }
         setContentView(R.layout.activity_search)
 
         val inputEditText = findViewById<EditText>(R.id.searchEditText)
         inputEditText.setText(textInEditText)
         val clearButton = findViewById<ImageButton>(R.id.searchButtonEraseText)
-        clearButton.visibility = clearButtonVisibility(textInEditText)
         val closeWindow = findViewById<ImageButton>(R.id.searchCloseWindow)
 
+
+        clearButton.visibility = clearButtonVisibility(textInEditText)
         closeWindow.setOnClickListener { finish() }
 
         clearButton.setOnClickListener {
@@ -43,7 +47,7 @@ class SearchActivity : AppCompatActivity() {
 
             override fun onTextChanged(s: CharSequence?, p1: Int, p2: Int, p3: Int) {
                 clearButton.visibility = clearButtonVisibility(s)
-                textInEditText = inputEditText.text.toString()
+                textInEditText = s.toString()
             }
 
             override fun afterTextChanged(p0: Editable?) {

@@ -28,14 +28,14 @@ class SettingsActivity : AppCompatActivity() {
         shareButton.setOnClickListener {
             val shareIntent = Intent(Intent.ACTION_SEND)
             shareIntent.putExtra(Intent.EXTRA_TEXT, getString(R.string.yandex_practicum))
-            shareIntent.type = "text/plain"
-            startActivity(Intent.createChooser(shareIntent, "Поделиться с:"))
+            shareIntent.type = getString(R.string.typeForShare)
+            startActivity(Intent.createChooser(shareIntent, getString(R.string.titleForShare)))
         }
         supportButton.setOnClickListener {
             val supportIntent = Intent(Intent.ACTION_SENDTO)
-            supportIntent.data = "mailto:".toUri()
+            supportIntent.data = getString(R.string.typeForSupport).toUri()
             supportIntent.putExtra(Intent.EXTRA_EMAIL, arrayOf(getString(R.string.myEmail)))
-            supportIntent.putExtra(Intent.EXTRA_TITLE, getString(R.string.titleEmail))
+            supportIntent.putExtra(Intent.EXTRA_SUBJECT, getString(R.string.titleEmail))
             supportIntent.putExtra(Intent.EXTRA_TEXT, getString(R.string.textEmail))
             startActivity(supportIntent)
         }

@@ -14,4 +14,8 @@
     <string name="titleEmail">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
     <string name="textEmail">Спасибо разработчикам и разработчицам за крутое приложение!"</string>
     <string name="userAgreements">"https://yandex.ru/legal/practicum_offer/ru/"</string>
+
+    <string name="titleForShare">Поделиться с:</string>
+    <string name="typeForShare">text/plain</string>
+    <string name="typeForSupport">mailto:</string>
 </resources>
