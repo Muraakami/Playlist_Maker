@@ -12,15 +12,17 @@
         <item name="android:textSize">@dimen/text_size</item>
         <item name="textAllCaps">false</item>
         <item name="cornerRadius">@dimen/main_menu_button_radius</item>
+
         <item name="iconGravity">textStart</item>
         <item name="iconTint">@color/blackYP</item>
         <item name="iconPadding">@dimen/icon_and_text_padding</item>
+
         <item name="fontFamily">@font/ys_display_medium</item>
         <item name="fontWeight">500</item>
         <item name="android:letterSpacing">0</item>
     </style>
     
-    <style name="menuSettingsTextSettings">
+    <style name="menuSettingsTextHeader">
         <item name="android:textSize">@dimen/text_size</item>
         <item name="android:textColor">@color/blackYP</item>
         <item name="fontFamily">@font/ys_display_medium</item>
@@ -40,8 +42,52 @@
         <item name="android:tint">@color/blackYP</item>
         <item name="android:background">@color/whiteYP</item>
     </style>
+
     <style name="menuSettingsItemsIcons">
+        <item name="android:background">@color/whiteYP</item>
         <item name="android:tint">@color/grayYP</item>
     </style>
+
+    <style name="menuSearchItemsButtons">
+        <item name="android:tint">@color/blackYP</item>
+        <item name="android:background">@color/whiteYP</item>
+    </style>
+
+    <style name="menuSearchTextHeader">
+        <item name="android:textSize">@dimen/text_size</item>
+        <item name="android:textColor">@color/blackYP</item>
+        <item name="fontFamily">@font/ys_display_medium</item>
+        <item name="fontWeight">500</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="menuSearchBackgroundLine">
+        <item name="android:background">@drawable/background_search</item>
+    </style>
+
+    <style name="menuSearchIcon">
+        <item name="tint">@color/grayYP</item>
+        <item name="android:background">@color/grayLightYP</item>
+    </style>
+
+    <style name="menuSearchTextEdit">
+        <item name="android:textColorHint">@color/grayYP</item>
+        <item name="backgroundTint">@color/grayLightYP</item>
+        <item name="android:lines">1</item>
+        <item name="android:inputType">text</item>
+        <item name="android:textCursorDrawable">@drawable/ic_cursor</item>
+
+        <item name="android:textColor">@color/blackYP</item>
+        <item name="fontFamily">@font/ys_display_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="fontWeight">400</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="menuSearchEraseButton">
+        <item name="tint">@color/grayYP</item>
+        <item name="android:background">@color/grayLightYP</item>
+    </style>
+
 
 </resources>

@@ -28,6 +28,7 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".SearchActivity"
+            android:screenOrientation="portrait"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity

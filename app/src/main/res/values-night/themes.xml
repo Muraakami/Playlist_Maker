@@ -8,4 +8,8 @@
     <style name="SettingsTheme">
         <item name="android:background">@color/blackYP</item>
     </style>
+
+    <style name="SearchTheme">
+        <item name="android:background">@color/blackYP</item>
+    </style>
 </resources>
