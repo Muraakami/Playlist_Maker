@@ -2,8 +2,15 @@
     <!-- Base application theme. -->
     <style name="Base.Theme.PlaylistMaker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:background">@color/blueYP</item>
+        <item name="android:textColor">@color/whiteYP</item>
     </style>
 
-    <style name="Theme.PlaylistMaker" parent="Base.Theme.PlaylistMaker" />
+    <style name="SettingsTheme">
+        <item name="android:background">@color/whiteYP</item>
+    </style>
+
+    <style name="SearchTheme">
+        <item name="android:background">@color/whiteYP</item>
+    </style>
 </resources>
